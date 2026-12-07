@@ -117,7 +117,8 @@ section {
     align-items: center;
     justify-content: center;
     gap: 40px;
-    flex-wrap: wrap;
+    max-width: 900px;
+    margin: auto;
 }
 
 .about-content img {
@@ -128,11 +129,65 @@ section {
 }
 
 .about-text {
-    max-width: 450px;
+    flex: 1;
+    max-width: 500px;
     line-height: 1.8;
     color: #ccc;
 }
 
+.about-text h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.more-about {
+    margin-top: 20px;
+    padding: 15px;
+    border-left: 3px solid #aaa;
+    background: #191919;
+}
+
+.more-about h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.more-about p {
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+/* Mobile */
+@media(max-width: 700px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .more-about {
+        text-align: left;
+    }
+}
+
+.extra-info {
+    flex: 0 0 150px;
+    margin-top: 0;
+    maregin-left: 10px;
+    padding: 15px;
+    border-left: 3px solid #aaa;
+    color: #aaa;
+}
+
+.extra-info h3 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.extra-info p {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #aaa;
+}
 /* Gallery */
 .gallery {
     background: #191919;
@@ -270,6 +325,41 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+.contact-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #111;
+}
+
+.contact-section h2 {
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    color: white;
+    background-color: #333;
+    padding: 12px 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background-color: #f8f8f8;
+    transform: translateY(-3px);
+
 </style>
 </head>
 
@@ -306,17 +396,30 @@ footer {
     <h2 class="section-title">About Me</h2>
 
     <div class="about-content">
+
         <img src="face.jpg" alt="My picture">
 
         <div class="about-text">
+
             <h2>Nice to meet you!</h2>
 
             <p>
                 Hello! My name is Davaajargal.
-                I am a student of Gachon university in South Korea.
-                I like to share some of my favorite things and experiences on this website.
+                I am a student at Gachon University
+                in South Korea.
+                I like to share some of my favorite
+                things and experiences on this website.
                 Enjoy my space.
             </p>
+
+            <div class="more-about">
+                <h3>More About Me</h3>
+
+                <p>MBTI: ENTP</p>
+                <p>Zodiac: Pisces</p>
+                <p>Interests: Anime, Music, Games</p>
+            </div>
+
         </div>
     </div>
 </section>
@@ -379,14 +482,21 @@ footer {
 </section>
 
 <!-- Contact -->
-<section class="contact" id="contact">
-    <h2 class="section-title">Contact Me</h2>
+<section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Feel free to contact me!</p>
 
-    <p>Thank you for visiting my website!</p>
-    <p>Email: davaabno@gmail.com.com</p>
-    <p>Instagram: @davaa_3</p>
+    <div class="contact-links">
+        <a href="https://www.instagram.com/davaa_3/"
+           target="_blank">
+            Instagram
+        </a>
+
+        <a href="mailto:davaabno@gmail.com">
+            Gmail
+        </a>
+    </div>
 </section>
-
 <!-- Footer -->
 <footer>
     <p>© 2026 My Personal Space | Made by Me</p>
